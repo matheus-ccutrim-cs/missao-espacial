@@ -1,0 +1,21 @@
+RELATORIO DE TELEMETRIA - MISSAO DE EXPLORACAO ESPACIAL AUTONOMA 2026
+====================================================================
+
+Rover ID: 15
+Distancia percorrida: 2.90 km
+Bateria: 88%
+Desgaste: 37%
+Status: OPERACIONAL
+--------------------------------------------------------------------
+Rover ID: 230
+Distancia percorrida: 20.50 km
+Bateria: 64%
+Desgaste: 100%
+Status: CRITICO
+--------------------------------------------------------------------
+Rover ID: 104
+Distancia percorrida: 12.70 km
+Bateria: 91%
+Desgaste: 93%
+Status: CRITICO
+--------------------------------------------------------------------
